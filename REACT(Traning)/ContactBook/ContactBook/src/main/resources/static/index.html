@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Book</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header" id="headerSection">
+        <h1>📒 Contact Book</h1>
+    </div>
+
+    <div class="form" id="formSection">
+
+        <input type="hidden" id="id">
+
+        <input type="text" id="name" placeholder="👤 Full Name">
+
+        <input type="text" id="phone" placeholder="📞 Phone Number">
+
+        <input type="email" id="email" placeholder="📧 Email">
+
+        <input type="text" id="address" placeholder="🏠 Address">
+
+        <button class="save-btn" onclick="saveContact()">
+            Save Contact
+        </button>
+
+    </div>
+
+    <div class="search-box" id="searchSection">
+
+    <h2>Search Contact</h2>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Contact..."
+        onkeyup="searchContact()">
+
+</div>
+
+    
+
+    <button class="view-btn" onclick="showContacts()">
+    📋 View Contact List
+</button>
+
+
+<div class="table-card" id="contactSection" style="display:none;">
+
+    <h2>Contact List</h2>
+
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Address</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="contactList"></tbody>
+    </table>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
